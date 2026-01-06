@@ -1,0 +1,4 @@
+[14-Sep-2025 11:24:22 America/Boise] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home2/hrntechs/public_html/drkhare/procedure.php:30
+Stack trace:
+#0 {main}
+  thrown in /home2/hrntechs/public_html/drkhare/procedure.php on line 30
